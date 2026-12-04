@@ -48,6 +48,7 @@ function Register() {
       <input
         id="nombre"
         type="text"
+        placeholder="Ej: Laura"
         value={nombre}
         onChange={(e) => setNombre(e.target.value)}
         required
@@ -57,6 +58,7 @@ function Register() {
       <input
         id="email"
         type="email"
+        placeholder="tu@email.com"
         value={email}
         onChange={(e) => setEmail(e.target.value)}
         required
@@ -66,6 +68,7 @@ function Register() {
       <input
         id="password"
         type="password"
+        placeholder="Mínimo 8 caracteres"
         value={password}
         onChange={(e) => setPassword(e.target.value)}
         required
@@ -75,6 +78,7 @@ function Register() {
       <input
         id="repetir"
         type="password"
+        placeholder="Escribe la misma contraseña"
         value={repetir}
         onChange={(e) => setRepetir(e.target.value)}
         required

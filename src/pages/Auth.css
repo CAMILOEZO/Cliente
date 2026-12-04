@@ -73,6 +73,11 @@
   font-size: 14px;
 }
 
+/* Texto de ejemplo que se ve dentro del campo vacío */
+.tarjeta input::placeholder {
+  color: var(--text-muted);
+}
+
 .tarjeta input:focus {
   outline: none;
   border-color: var(--neon-500);

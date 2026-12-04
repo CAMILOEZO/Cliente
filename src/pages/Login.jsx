@@ -32,6 +32,7 @@ function Login() {
       <input
         id="email"
         type="email"
+        placeholder="tu@email.com"
         value={email}
         onChange={(e) => setEmail(e.target.value)}
         required
@@ -41,6 +42,7 @@ function Login() {
       <input
         id="password"
         type="password"
+        placeholder="Tu contraseña"
         value={password}
         onChange={(e) => setPassword(e.target.value)}
         required
